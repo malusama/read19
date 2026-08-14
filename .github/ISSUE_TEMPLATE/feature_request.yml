@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest an improvement to the Read19 review workflow
+title: "[Idea]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Go-review problem
+      description: What are you trying to understand or complete during review?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Current workflow
+      description: How do you handle this today, and where does it become difficult?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested improvement
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Most relevant surface
+      options:
+        - Review board
+        - Import and sharing
+        - Human SL or style analysis
+        - Web, desktop, or mobile app
+        - CLI or API
+        - KaTrain connection
+        - Community
+        - Documentation

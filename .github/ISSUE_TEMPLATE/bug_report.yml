@@ -1,0 +1,67 @@
+name: Bug report
+description: Report a reproducible problem in Read19
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Remove private SGF metadata, account details, tokens, and payment information before submitting.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Product surface
+      options:
+        - Web
+        - Android
+        - iOS
+        - macOS
+        - Windows
+        - CLI or API
+        - KaTrain connection
+        - Community
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Device, operating system, browser or app version
+      placeholder: macOS 16, Safari 20, Read19 web
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use the smallest reproducible sequence.
+      placeholder: |
+        1. Open ...
+        2. Import ...
+        3. Select ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or other evidence
+      description: Redact names, tokens, email addresses, and private game data.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed credentials, payment details, and private player or game information.
+          required: true
